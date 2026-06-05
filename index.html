@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin >
+    <link
+      href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Jaro:opsz@6..72&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body onload="typeWriter()">
+    <header>
+      <h2 class="logo">WeMonitor</h2>
+      <nav class="navigation">
+        <a href="index.html">Home</a>
+        <a href="/meter.html">Meter</a>
+        <a href="/graph.html">Graph</a>
+        <a href="/calculator.html">$-Calculator</a>
+        <button class="btnLogin-popup">Login</button>
+      </nav>
+    </header>
+    <pre id="demo"></pre>
+    <div class="about">Take control of your home energy use right from your phone. See what’s on in real time, keep track of where your bill is going. Make brighter decisions that are good for you, your wallet, and the environment.
+
+      <p>'Our app seamlessly integrates with smart meters in our households connected with a hardware component that we are building providing real time insights, helping users to track their electricity consumption in real time, allowing them in being more efficient with their electricity consumption.'</p>
+    </div>
+
+
+    <div class="wrapper">
+      <span class="icon-close"
+        ><ion-icon name="close-circle-outline"></ion-icon>
+      </span>
+      <div class="form-box login">
+        <h2>Login</h2>
+        <form action="#">
+          <div class="input-box">
+            <span class="icon"><ion-icon name="mail"></ion-icon></span>
+            <input type="email" required />
+            <label>Email</label>
+          </div>
+          <div class="input-box">
+            <span class="icon"><ion-icon name="lock-closed"></ion-icon></span>
+            <input type="password" required />
+            <label>Password</label>
+          </div>
+          <div class="remember-forgot">
+            <label><input type="checkbox" />Remember me </label>
+            <a href="#">Forgot Password?</a>
+          </div>
+          <button type="submit" class="btn">Login</button>
+          <div class="login-register">
+            <p>
+              Don't have an account?<a href="#" class="register-link"
+                >Register</a
+              >
+            </p>
+          </div>
+        </form>
+      </div>
+
+      <div class="form-box register">
+        <h2>Registration</h2>
+        <form action="#">
+          <div class="input-box">
+            <span class="icon"><ion-icon name="person"></ion-icon></span>
+            <input type="text" required />
+            <label>Username</label>
+          </div>
+          <div class="input-box">
+            <span class="icon"><ion-icon name="mail"></ion-icon></span>
+            <input type="email" required />
+            <label>Email</label>
+          </div>
+          <div class="input-box">
+            <span class="icon"><ion-icon name="lock-closed"></ion-icon></span>
+            <input type="password" required />
+            <label>Password</label>
+          </div>
+          <div class="remember-forgot">
+            <label
+              ><input type="checkbox" />agree to the terms & conditions
+            </label>
+          </div>
+          <button type="submit" class="btn">Register</button>
+          <div class="login-register">
+            <p>
+              Already have an account?<a href="#" class="login-link">Login</a>
+            </p>
+          </div>
+        </form>
+      </div>
+    </div>
+
+  <script>
+  var i = 0;
+  var txt = 'Welcome to our smartmetering \n app WeMonitor \n \n A Smart App For A Bright Home';
+  speed = 50;
+
+function typeWriter() {
+  if (i < txt.length) {
+    document.getElementById("demo").innerHTML += txt.charAt(i);
+    i++;
+    setTimeout(typeWriter, speed);
+  }
+}
+</script>
+    <script src="index.js"></script>
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+
+    <script>
+      window.embeddedChatbotConfig = {
+      chatbotId: "TTJCdvKk59miPSgqFP0H-",
+      domain: "www.chatbase.co"
+      }
+      </script>
+      <script
+      src="https://www.chatbase.co/embed.min.js"
+      chatbotId="TTJCdvKk59miPSgqFP0H-"
+      domain="www.chatbase.co"
+      defer>
+      </script>
+
+  </body>
+</html>
